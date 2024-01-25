@@ -2,7 +2,7 @@ Welcome to the 44643Sec03Team02Spring2024FinalProject wiki!
 
 1.What app are you planning to develop? Who are the target users of your app?            
   Description: 
-   Our group plans to develop the "WeatherWise" app, which offers weather insights. People who desire specific, location-specific weather information, 
+   Our group plans to develop the "Climatic weather" app, which offers weather insights. People who desire specific, location-specific weather information, 
    predictions, and insights are the main target audience for this app.
 
 2. What specific features do you intend to implement?
@@ -15,9 +15,9 @@ Welcome to the 44643Sec03Team02Spring2024FinalProject wiki!
    6. Sunrise/Sunset Insights: Enhances daily planning by providing comprehensive information on sunrise and sunset times.
 
 3. Roles and Responsibilities:
-    1. Project Manager (S566168-Akhil Reddy Depa): Coordinates tasks, ensures accurate weather data integration, and oversees overall development.
-    2. UI/UX Designer (S567161-Udaykiran Devarapalli): Designs an intuitive interface for easy access to weather information. 
-    3. Backend Developer (S559298-Sushma Mundlamuri): Focuses on efficiency when implementing app features and retrieving weather data.
+    1. Project Manager (S559298- Sushma Mundlamuri): Coordinates tasks, ensures accurate weather data integration, and oversees overall development.
+    2. UI/UX Designer (S566168-Akhil Reddy Depa): Designs an intuitive interface for easy access to weather information. 
+    3. Backend Developer (S559298-UdayKiran Reddy Devarapally): Focuses on efficiency when implementing app features and retrieving weather data.
     4. Tester: Conducts testing to ensure accurate weather data, functionality, and identify potential issues.
 
 
