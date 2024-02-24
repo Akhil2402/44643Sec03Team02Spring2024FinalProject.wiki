@@ -10,7 +10,7 @@ Spirnt#03
 1.In the first Commit We created the project and added UI for first screen
 ![409e8c21-c59c-4d17-8f03-433e6b644830](https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/143120291/315b6f57-7642-4108-a109-616b58ee152e)
 
-2.In the second Commit we added the Lottie animation and implemented functionality
+2.In the second Commit we added the Lottie animation
 
 <img width="1440" alt="Screenshot 2024-02-20 at 2 46 32 PM" src="https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/143120291/6ad34a31-4d57-47e3-9557-59ba4dd8338c">
 
