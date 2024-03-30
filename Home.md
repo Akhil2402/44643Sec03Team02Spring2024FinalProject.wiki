@@ -32,6 +32,32 @@ Spirnt#04
 9.In the third Commit(UdayKiranReddy Devarapally) Added Cocoa touch class of settings and added outlets,actions and constraints to settings screen.
 
 <img width="1440" alt="Screenshot 2024-03-08 at 4 04 52 PM" src="https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/143120291/7c0d0fa8-ceaf-4a5a-b722-f7d12ffe862e">
+________________________________________________________________________________________________________________________________________________
+
+Sprint # 05
+
+1.In the first Commit(Akhil Reddy Depa) Added logic for SignUp page.
+
+2.In the first Commit(Sushma Mundlamuri) Added firebase to Real vision.
+
+3.In the first Commit(Udaykiranreddy Devarapally) Added Functionality to the Forgot password and reset the password.
+
+
+
+4.In the second Commit(Akhil Reddy Depa) Added code for share button in settings.
+
+5.In the second Commit(Sushma Mundlamuri) Added some functionality for image picking in Home Screen.
+
+6.In the second Commit(Udaykiranreddy Devarapally) Added outlets and actions of Facebook and Google Buttons.
+
+
+
+7.In the third Commit(Akhil Reddy Depa) Connected help to setting through sequence and added code for help.
+
+8.In the third Commit(Sushma Mundlamuri) Created screen for Privacy and policy.
+
+9.In the third Commit(Udaykiranreddy Devarapally) Added View Controller for help button.
+
 
 
 
