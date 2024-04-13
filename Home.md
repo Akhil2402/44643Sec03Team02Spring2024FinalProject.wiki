@@ -75,6 +75,7 @@ Sprint # 06
 
 3.In the first Commit(Udaykiranreddy Devarapally) Added outlets and actions of screen to the home screen.
 
+<img width="1276" alt="Screenshot 2024-04-12 at 9 47 03 PM" src="https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/142834279/3c52d0a3-1b94-4e91-99a2-46ce5d23bf22">
 
 
 4.In the second Commit(Akhil Reddy Depa) Added code for share button in settings.
