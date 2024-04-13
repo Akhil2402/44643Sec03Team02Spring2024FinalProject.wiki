@@ -65,6 +65,31 @@ Sprint # 05
 
 <img width="1276" alt="Screenshot 2024-03-29 at 9 33 33 PM" src="https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/142834279/825b66bb-4c5c-4ecc-8452-384322309c52">
 
+__________________________________________________________________________________________________________________________________________________
+
+Sprint # 06
+
+1.In the first Commit(Akhil Reddy Depa) Added google and facebook buttons in login page and also added functionalities to validate email and password in the login page.
+
+2.In the first Commit(Sushma Mundlamuri) Added another screen for homescreen and implemented some UI.
+
+3.In the first Commit(Udaykiranreddy Devarapally) Added outlets and actions of screen to the home screen.
+
+
+
+4.In the second Commit(Akhil Reddy Depa) Added code for share button in settings.
+
+5.In the second Commit(Sushma Mundlamuri) Added some functionality for image picking in Home Screen.
+
+6.In the second Commit(Udaykiranreddy Devarapally) Added outlets and actions of Facebook and Google Buttons.
+
+
+
+7.In the third Commit(Akhil Reddy Depa) Connected help to setting through sequence and added code for help.
+
+8.In the third Commit(Sushma Mundlamuri) Created screen for Privacy and policy.
+
+9.In the third Commit(Udaykiranreddy Devarapally) Added View Controller for help button.
 
 
 
