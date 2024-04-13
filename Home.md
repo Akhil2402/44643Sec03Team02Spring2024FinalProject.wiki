@@ -84,6 +84,7 @@ Sprint # 06
 
 6.In the second Commit(Udaykiranreddy Devarapally) Added outlets and actions of Facebook and Google Buttons.
 
+<img width="1271" alt="Screenshot 2024-04-12 at 9 48 54 PM" src="https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/142834279/9ccd5d8e-6b0e-4912-b700-7852a129fd74">
 
 
 7.In the third Commit(Akhil Reddy Depa) Connected help to setting through sequence and added code for help.
