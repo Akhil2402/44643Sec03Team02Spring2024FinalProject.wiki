@@ -69,30 +69,29 @@ ________________________________________________________________________________
 
 Sprint # 06
 
-1.In the first Commit(Akhil Reddy Depa) Added google and facebook buttons in login page and also added functionalities to validate email and password in the login page.
-
-2.In the first Commit(Sushma Mundlamuri) Added another screen for homescreen and implemented some UI.
-
-3.In the first Commit(Udaykiranreddy Devarapally) Added outlets and actions of screen to the home screen.
+1.In the first Commit(Akhil Reddy Depa) Made some changes to UI.
+2.In the first Commit(Sushma Mundlamuri) Modified all the required functionalities.
+3.In the first Commit(Udaykiranreddy Devarapally) Added screen for terms and made changes in text filed.
 
 <img width="1276" alt="Screenshot 2024-04-12 at 9 47 03 PM" src="https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/142834279/3c52d0a3-1b94-4e91-99a2-46ce5d23bf22">
 
 
-4.In the second Commit(Akhil Reddy Depa) Added code for share button in settings.
+4.In the second Commit(Akhil Reddy Depa) Added screen for live camera and given access for camera.
 
-5.In the second Commit(Sushma Mundlamuri) Added some functionality for image picking in Home Screen.
+5.In the second Commit(Sushma Mundlamuri) Created a live class and some logic in class.
 
-6.In the second Commit(Udaykiranreddy Devarapally) Added outlets and actions of Facebook and Google Buttons.
+6.In the second Commit(Udaykiranreddy Devarapally) Added some functionality in LiveVC.
 
 <img width="1271" alt="Screenshot 2024-04-12 at 9 48 54 PM" src="https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/142834279/9ccd5d8e-6b0e-4912-b700-7852a129fd74">
 
 
-7.In the third Commit(Akhil Reddy Depa) Connected help to setting through sequence and added code for help.
+7.In the third Commit(Akhil Reddy Depa) Added firebase integration for SignUpVC.
 
-8.In the third Commit(Sushma Mundlamuri) Created screen for Privacy and policy.
+8.In the third Commit(Sushma Mundlamuri) Added firebase for ResetPasswordVC.
 
-9.In the third Commit(Udaykiranreddy Devarapally) Added View Controller for help button.
+9.In the third Commit(Udaykiranreddy Devarapally) Added firebase logic for RealvisionVC.
 
+<img width="1275" alt="Screenshot 2024-04-12 at 9 50 01 PM" src="https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/142834279/10b62fd7-adb0-4040-9779-aa51adf6d579">
 
 
 
