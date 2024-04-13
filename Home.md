@@ -70,7 +70,9 @@ ________________________________________________________________________________
 Sprint # 06
 
 1.In the first Commit(Akhil Reddy Depa) Made some changes to UI.
+
 2.In the first Commit(Sushma Mundlamuri) Modified all the required functionalities.
+
 3.In the first Commit(Udaykiranreddy Devarapally) Added screen for terms and made changes in text filed.
 
 <img width="1276" alt="Screenshot 2024-04-12 at 9 47 03 PM" src="https://github.com/Akhil2402/44643Sec03Team02Spring2024FinalProject/assets/142834279/3c52d0a3-1b94-4e91-99a2-46ce5d23bf22">
